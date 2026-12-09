@@ -52,7 +52,7 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 <table>
 <tr>
-<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0242266.g003" alt="Geographically weighted coefficients of forced migration on anthropogenic expansion, 2006 to 2016"></td>
+<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=medium&id=10.1371/journal.pone.0242266.g003" alt="Geographically weighted coefficients of forced migration on anthropogenic expansion, 2006 to 2016"></td>
 <td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0301552.g001" alt="Areas with a significant increase in night-time light radiance, 2018 to 2021"></td>
 </tr>
 <tr>
