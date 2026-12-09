@@ -52,12 +52,12 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 <table>
 <tr>
-<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=medium&id=10.1371/journal.pone.0242266.g003" alt="Geographically weighted coefficients of forced migration on anthropogenic expansion, 2006 to 2016"></td>
-<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0301552.g001" alt="Areas with a significant increase in night-time light radiance, 2018 to 2021"></td>
+<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=medium&id=10.1371/journal.pone.0242266.g003" alt="Geographically weighted coefficients of forced migration on anthropogenic expansion, 2006 to 2013"></td>
+<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0301552.g003" alt="Venezuelan migrants by municipality of Colombia, 2018 to 2021"></td>
 </tr>
 <tr>
-<td><sub>How strongly forced migration drives the expansion of the anthropogenic footprint, by region, 2006 to 2016. Camargo et al. 2020, CC BY 4.0.</sub></td>
-<td><sub>Where night-time lights grew significantly during the Venezuelan migration, 2018 to 2021. Silva Barbosa et al. 2024, CC BY 4.0.</sub></td>
+<td><sub>How strongly forced migration drives the expansion of the anthropogenic footprint, by region, 2006 to 2013. Camargo et al. 2020, CC BY 4.0.</sub></td>
+<td><sub>Venezuelan migrants by municipality, 2018 to 2021, estimated from social-network advertising data and set against urban growth seen in night-time lights. Silva Barbosa et al. 2024, CC BY 4.0.</sub></td>
 </tr>
 </table>
 
