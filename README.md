@@ -14,14 +14,6 @@ Closing that gap is the core of my work: combining technology with stakeholder e
 
 Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Program Director, Government and Public Transformation, Tecnológico de Monterrey, Mexico City. Founder of [Capybara Geek Center](https://capybaracenter.blogspot.com/).
 
-<table>
-<tr>
-<td align="center" width="25%"><h3>8 / 8</h3><sub>seeded defects blocked by the JANUS gates; 0 / 8 with the gates off</sub></td>
-<td align="center" width="25%"><h3>872M</h3><sub>GDELT news events behind the conflict framing elasticity, 40 countries</sub></td>
-<td align="center" width="25%"><h3>20,864</h3><sub><i>P. falciparum</i> genomes read with topology, with the limits stated</sub></td>
-<td align="center" width="25%"><h3>299</h3><sub>ground-truth fires behind the early warning model, scored in public</sub></td>
-</tr>
-</table>
 
 ---
 
@@ -36,6 +28,64 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 **Early warning systems, held to account.** Operational wildfire, flood and heat risk delivered as situation reports that fire brigades and municipalities use before a season rather than after it. Every report ends with binding tests that are scored in public, including when they fail.
 
 **Method.** Calibrated detection with matched negative controls, topological data analysis, and auditability contracts for analysis pipelines. A screen is judged by what it correctly rejects.
+
+---
+
+## From data to decision
+
+<sub>Three end-to-end pipelines, each running from a raw signal to something a decision-maker can act on.</sub>
+
+### End-to-end, information-based decision making in policy
+
+**From mobile phone data to urban acupuncture: an impact evaluation design in the context of a humanitarian crisis.**
+
+<table>
+<tr>
+<td width="45%"><img src="https://revistas.urosario.edu.co/xml/3596/359663370012/359663370012_gf5.png" alt="Contact network for Bogotá over time, built from mobility data"><br><sub>Contact network for Bogotá over time. Figure from Isaza Villamizar et al. 2020, CC BY-NC-ND 4.0.</sub></td>
+<td><code>mobile-phone mobility → contact networks → high-transmission zones → targeted pedestrianization → quasi-experimental evaluation</code><br><br>During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data into contact networks, used them to find the zones with the highest transmission risk, and designed a small, targeted intervention there: pedestrianization as urban acupuncture. We implemented it, measured it and evaluated its impact as a quasi-experiment. Pedestrianization is associated with reduced network centrality in the zones with the highest transmission risk.<br><a href="https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.9205">Isaza Villamizar et al. 2020, <i>Desafíos</i></a> · evaluation under review at the <i>Journal of Computational Social Science</i></td>
+</tr>
+</table>
+
+### Reading migration from space
+
+**How armed conflict and the Venezuelan crisis shape land use, as we see it from space.**
+
+<table>
+<tr>
+<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0242266.g003" alt="Geographically weighted coefficients of forced migration on anthropogenic expansion, 2006 to 2016"></td>
+<td width="50%"><img src="https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0301552.g001" alt="Areas with a significant increase in night-time light radiance, 2018 to 2021"></td>
+</tr>
+<tr>
+<td><sub>How strongly forced migration drives the expansion of the anthropogenic footprint, by region, 2006 to 2016. Camargo et al. 2020, CC BY 4.0.</sub></td>
+<td><sub>Where night-time lights grew significantly during the Venezuelan migration, 2018 to 2021. Silva Barbosa et al. 2024, CC BY 4.0.</sub></td>
+</tr>
+</table>
+
+<code>Landsat and night-time lights (Earth Engine) → anthropogenic footprint → displacement and migration estimates → spatial econometrics</code>
+
+- **Armed conflict.** Remote sensing of anthropogenic change from 1984 to 2013, set against forced displacement in a country with some 7 million internal migrants. Forced migration is positively related to rural-urban migration and negatively to interregional displacement, and geographically weighted regression shows the relationship changing by region and period. [Camargo et al. 2020, *PLoS ONE*](https://doi.org/10.1371/journal.pone.0242266)
+- **The Venezuelan crisis.** Year-over-year urban growth from night-time imagery, migration estimated from social-network advertising data to get around underreporting and informal border crossings, and an econometric model of how migration and socioeconomic factors drive urban growth, 2018 to 2021. [Silva Barbosa et al. 2024, *PLoS ONE*](https://doi.org/10.1371/journal.pone.0301552)
+
+### How humans move, how pathogens evolve
+
+**Spatio-temporal analysis of genomic samples in a vulnerable region of Colombia.**
+
+<table>
+<tr>
+<td width="50%"><img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-020-60676-1/MediaObjects/41598_2020_60676_Fig2_HTML.png" alt="P. falciparum infections in Guapi by municipality or region of origin"></td>
+<td width="50%"><img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-020-60676-1/MediaObjects/41598_2020_60676_Fig4_HTML.png" alt="TDA network of the parasite population diagnosed in Guapi and the malaria transmission unit"></td>
+</tr>
+<tr>
+<td><sub>Where infections diagnosed in Guapi came from: how people move shapes what the health post sees.</sub></td>
+<td><sub>Topological (Mapper) network of the parasite population, 2014 to 2017, and the transmission unit it defines.</sub></td>
+</tr>
+</table>
+
+<code>case records and travel origin → parasite genotyping → population structure → topological network → transmission unit</code>
+
+On the Colombian Pacific coast, we combined case records, where each patient came from and parasite genetics to define the transmission unit served by one health facility (the area that contributes 95 % of its cases), and used topological data analysis to map the connectivity between the parasite populations circulating inside it. Our first application of TDA to pathogen data. It also sized the asymptomatic reservoir and the Pfhrp2/3 deletions that make rapid tests miss cases. [Knudson et al. 2020, *Scientific Reports*](https://doi.org/10.1038/s41598-020-60676-1) · <sub>figures CC BY 4.0</sub>
+
+<sub>Most of the data analysis and software for the Bogotá and Guapi projects was developed by Felipe González-Casabianca and Andrea Parra.</sub>
 
 ---
 
@@ -68,11 +118,9 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 **FAIR2Adapt: FAIR-by-design data for climate adaptation.** A European project that builds FAIR digital objects, an RO-Crate profile for climate adaptation and nanopublication workflows around six case studies. JANUS's provenance packaging is inspired by this work. Contributing author of *D6.1 Stocktaking report on adaptation data and knowledge needs* ([Zenodo, 10.5281/zenodo.18017945](https://doi.org/10.5281/zenodo.18017945)) · [project](https://fair2adapt-eosc.eu) · [code](https://github.com/FAIR2Adapt).
 
-### Public policy, end to end
+### Early warning that gets scored
 
-**Bogotá: pedestrianization in COVID-19 high-transmission zones.** We designed the intervention from mobile-phone mobility and contact-network data, implemented it, measured it and evaluated its impact as a quasi-experiment: pedestrianization is associated with reduced network centrality in the zones with the highest transmission risk. [Isaza Villamizar et al. 2020, *Desafíos*](https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.9205) · evaluation under review at the *Journal of Computational Social Science*.
-
-**Capybara: early warning that gets scored.** Wildfire, flood and heat risk for municipalities and countries, published as [situation reports](https://capybaracenter.blogspot.com/) and held to the JANUS discipline in [capybara-ews](https://github.com/alejandrofeged/capybara-ews).
+**Capybara.** Wildfire, flood and heat risk for municipalities and countries, published as [situation reports](https://capybaracenter.blogspot.com/) and held to the JANUS discipline in [capybara-ews](https://github.com/alejandrofeged/capybara-ews).
 
 <table>
 <tr>
@@ -85,20 +133,14 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 </tr>
 </table>
 
-### Pathogens and topology
+### Topology of evolution
 
 <table>
-<tr>
-<td width="45%"><img src="https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41598-020-60676-1/MediaObjects/41598_2020_60676_Fig4_HTML.png" alt="Mapper network of Plasmodium falciparum cases in Guapi"></td>
-<td><b>Guapi, Colombian Pacific: malaria at the scale where control happens.</b> Combining parasite genetics with case data, we defined the transmission unit served by one health facility (the area that contributes 95 % of its cases) and used topological data analysis to map the connectivity between the parasite populations circulating inside it. Our first application of TDA to pathogen data. It also sized the asymptomatic reservoir and the Pfhrp2/3 deletions that make rapid tests miss cases.<br><a href="https://doi.org/10.1038/s41598-020-60676-1">Knudson et al. 2020, <i>Scientific Reports</i></a><br><sub>Figure from the paper, CC BY 4.0.</sub></td>
-</tr>
 <tr>
 <td><img src="https://github.com/alejandrofeged/shapesofevolution/raw/main/topological-evolution/figures/method_walkthrough.png" alt="From genomes to shape: the TDA pipeline"></td>
 <td><b>The shape of evolution.</b> What persistent homology can and cannot recover from genetic-distance data, with an admissibility screen computed before any model is fitted and a detection threshold calibrated against 109 matrices with known ground truth. Applied to MalariaGEN Pf7 and <i>Arabidopsis</i>.<br><a href="https://www.biorxiv.org/content/10.1101/2026.06.18.733071v1">bioRxiv preprint</a> · in revision at <i>PLOS ONE</i> · <a href="https://github.com/alejandrofeged/shapesofevolution">code</a></td>
 </tr>
 </table>
-
-<sub>Most of the data analysis and software for the Bogotá and Guapi projects was developed by Felipe González-Casabianca and Andrea Parra.</sub>
 
 ### Landscapes, fire and governance
 
