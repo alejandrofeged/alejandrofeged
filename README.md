@@ -1,4 +1,12 @@
-# Alejandro Feged-Rivadeneira
+<p align="center"><img src="assets/banners/profile.svg" alt="Alejandro Feged-Rivadeneira: evidence that reaches the person who decides" width="100%"></p>
+
+<p align="center">
+<a href="https://alejandrofeged.netlify.app/"><img src="https://img.shields.io/badge/website-alejandrofeged.netlify.app-22262B?style=flat-square" alt="Website"></a>
+<a href="https://scholar.google.com/citations?user=gUOdmrkAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-profile-22262B?style=flat-square" alt="Google Scholar"></a>
+<a href="https://orcid.org/0000-0001-8649-4213"><img src="https://img.shields.io/badge/ORCID-0000--0001--8649--4213-22262B?style=flat-square" alt="ORCID"></a>
+<a href="https://www.linkedin.com/in/alejandro-feged-b8a7121/"><img src="https://img.shields.io/badge/LinkedIn-alejandro--feged-22262B?style=flat-square" alt="LinkedIn"></a>
+<a href="mailto:alejandrofeged@gmail.com"><img src="https://img.shields.io/badge/email-alejandrofeged%40gmail.com-C1440E?style=flat-square" alt="Email"></a>
+</p>
 
 Never in history have we had so much information, and never have we failed so staggeringly to act on it.
 
@@ -6,7 +14,14 @@ Closing that gap is the core of my work: combining technology with stakeholder e
 
 Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Program Director, Government and Public Transformation, Tecnológico de Monterrey, Mexico City. Founder of [Capybara Geek Center](https://capybaracenter.blogspot.com/).
 
-<sub>This account holds reference implementations and replication materials, not day-to-day development. Team code for several of the projects below lives with collaborators and partner institutions, so the commit history here is sparse by design.</sub>
+<table>
+<tr>
+<td align="center" width="25%"><h3>8 / 8</h3><sub>seeded defects blocked by the JANUS gates; 0 / 8 with the gates off</sub></td>
+<td align="center" width="25%"><h3>872M</h3><sub>GDELT news events behind the conflict framing elasticity, 40 countries</sub></td>
+<td align="center" width="25%"><h3>20,864</h3><sub><i>P. falciparum</i> genomes read with topology, with the limits stated</sub></td>
+<td align="center" width="25%"><h3>299</h3><sub>ground-truth fires behind the early warning model, scored in public</sub></td>
+</tr>
+</table>
 
 ---
 
@@ -16,7 +31,7 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 **Public policy, end to end.** Designing an intervention from data, implementing it with government, measuring it and evaluating its impact.
 
-**Democratic erosion and public discourse.** Measures of media framing and polarization built from the GDELT event record (872 million news events) and from electoral conversation networks across sixteen elections.
+**Democratic erosion and public discourse.** Measures of media framing and polarization built from the GDELT event record and from electoral conversation networks in fourteen elections.
 
 **Early warning systems, held to account.** Operational wildfire, flood and heat risk delivered as situation reports that fire brigades and municipalities use before a season rather than after it. Every report ends with binding tests that are scored in public, including when they fail.
 
@@ -24,7 +39,34 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 ---
 
+## Featured repositories
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/alejandrofeged/Janus"><img src="assets/banners/Janus.svg" alt="JANUS"></a><br><b><a href="https://github.com/alejandrofeged/Janus">Janus</a></b> · reference implementation<br><sub>A validator that blocks export unless every quality gate and the claim-evidence contract pass, so the contract can run in CI. Python.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alejandrofeged/capybara-ews"><img src="assets/banners/capybara-ews.svg" alt="Capybara EWS"></a><br><b><a href="https://github.com/alejandrofeged/capybara-ews">capybara-ews</a></b> · operational model<br><sub>Multi-hazard wildfire and flood early warning in Earth Engine, with retractions and failed tests published. JavaScript.</sub></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/alejandrofeged/conflict-framing"><img src="assets/banners/conflict-framing.svg" alt="Conflict Framing Elasticity"></a><br><b><a href="https://github.com/alejandrofeged/conflict-framing">conflict-framing</a></b> · manuscript and code<br><sub>How strongly media tone reacts to conflict across 40 countries, 2017 to 2026. BigQuery, Python.</sub></td>
+<td valign="top"><a href="https://github.com/alejandrofeged/shape-of-democracy"><img src="assets/banners/shape-of-democracy.svg" alt="The Shape of Democracy"></a><br><b><a href="https://github.com/alejandrofeged/shape-of-democracy">shape-of-democracy</a></b> · manuscript and code<br><sub>Higher-order structure in electoral conversation networks that modularity does not see, tested against degree-preserving nulls. Python.</sub></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/alejandrofeged/shapesofevolution"><img src="assets/banners/shapesofevolution.svg" alt="The Shape of Evolution"></a><br><b><a href="https://github.com/alejandrofeged/shapesofevolution">shapesofevolution</a></b> · preprint and code<br><sub>What persistent homology can and cannot recover from genetic distance: simulations, a non-recombining control, MalariaGEN Pf7. Python.</sub></td>
+<td valign="top"><a href="https://github.com/alejandrofeged/Capybara"><img src="assets/banners/Capybara.svg" alt="Capybara TDA"></a><br><b><a href="https://github.com/alejandrofeged/Capybara">Capybara</a></b> · working code<br><sub>Where to cut a connected fuel bed: Liebig receptivity and the topology of fuel across three fire regimes. Python, Earth Engine.</sub></td>
+</tr>
+</table>
+
+<sub>This account holds reference implementations and replication materials, not day-to-day development. Team code for several of the projects below lives with collaborators and partner institutions, so the commit history here is sparse by design.</sub>
+
+---
+
 ## Research highlights
+
+### Auditable AI and FAIR evidence
+
+**JANUS: auditable LLM-assisted research.** A reference implementation whose validator blocks export unless every quality gate and the claim-evidence contract pass. The framework failed its own check first: the worked example was blocked on four of eight checks until it was corrected. [Current manuscript](https://github.com/alejandrofeged/Janus/blob/main/paper/janus_peerj.pdf) · [earlier preprint](https://doi.org/10.21203/rs.3.rs-7580516/v1) · [code](https://github.com/alejandrofeged/Janus).
+
+**FAIR2Adapt: FAIR-by-design data for climate adaptation.** A European project that builds FAIR digital objects, an RO-Crate profile for climate adaptation and nanopublication workflows around six case studies. JANUS's provenance packaging is inspired by this work. Contributing author of *D6.1 Stocktaking report on adaptation data and knowledge needs* ([Zenodo, 10.5281/zenodo.18017945](https://doi.org/10.5281/zenodo.18017945)) · [project](https://fair2adapt-eosc.eu) · [code](https://github.com/FAIR2Adapt).
 
 ### Public policy, end to end
 
@@ -75,7 +117,7 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 </tr>
 </table>
 
-### Democracy, media and AI
+### Democracy and media
 
 <table>
 <tr>
@@ -84,9 +126,7 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 </tr>
 </table>
 
-**The shape of democracy.** Topology of electoral conversation networks in sixteen elections and of asymmetric international cooperation in the GDELT record: structure that spectral measures of polarization cannot see, tested against degree-preserving and spectrum-preserving nulls. Submitted to *PNAS Nexus* · [code](https://github.com/alejandrofeged/shape-of-democracy). Builds on [Cárdenas-Sánchez et al. 2022, *Scientific Reports*](https://doi.org/10.1038/s41598-022-21861-6).
-
-**JANUS: auditable LLM-assisted research.** A reference implementation whose validator blocks export unless every quality gate and the claim-evidence contract pass, so the contract runs in continuous integration. [Current manuscript](https://github.com/alejandrofeged/Janus/blob/main/paper/janus_peerj.pdf) · [earlier preprint](https://doi.org/10.21203/rs.3.rs-7580516/v1) · [code](https://github.com/alejandrofeged/Janus).
+**The shape of democracy.** Topology of electoral conversation networks in fourteen elections and of international cooperation in the GDELT record: higher-order structure that modularity and other spectral measures of polarization do not determine, tested against degree-preserving null models. Manuscript · [code](https://github.com/alejandrofeged/shape-of-democracy). Builds on [Cárdenas-Sánchez et al. 2022, *Scientific Reports*](https://doi.org/10.1038/s41598-022-21861-6).
 
 The multi-hazard early warning model can also be opened directly in Earth Engine [here](https://code.earthengine.google.com/?accept_repo=users/alejandrofeged/human-print).
 
@@ -96,7 +136,8 @@ The multi-hazard early warning model can also be opened directly in Earth Engine
 
 Twenty-four years across primate behavioural ecology, malaria in the Amazon, urban ecology, epidemic response and computational social science. The question underneath has not changed: how the behaviour of a population becomes visible in data, and what has to happen for that visibility to change a decision.
 
-[Google Scholar](https://scholar.google.com/citations?user=gUOdmrkAAAAJ&hl=en) · [ORCID 0000-0001-8649-4213](https://orcid.org/0000-0001-8649-4213)
+<details>
+<summary><b>Selected peer-reviewed publications</b> (full list on <a href="https://scholar.google.com/citations?user=gUOdmrkAAAAJ&hl=en">Google Scholar</a>)</summary>
 
 **Cities, ecosystems and well-being**
 - Escobedo, Clerici, Staudhammer, **Feged-Rivadeneira**, Bohorquez, Tovar (2018). Trees and crime in Bogotá, Colombia: is the link an ecosystem disservice or service? *Land Use Policy* 78, 583–592.
@@ -119,13 +160,16 @@ Twenty-four years across primate behavioural ecology, malaria in the Amazon, urb
 **Behavioural ecology**
 - Wolovich, **Feged**, Evans, Green (2006). Social patterns of food sharing in monogamous owl monkeys. *American Journal of Primatology* 68, 1–12.
 
-Full list on [Google Scholar](https://scholar.google.com/citations?user=gUOdmrkAAAAJ&hl=en).
+**Reports**
+- FAIR2Adapt (2025). D6.1 Stocktaking report on adaptation data and knowledge needs. Zenodo. [10.5281/zenodo.18017945](https://doi.org/10.5281/zenodo.18017945). Contributing author.
+
+</details>
 
 ---
 
 ## Tools
 
-Python, R, SQL and BigQuery, Google Earth Engine, bash, LaTeX. Language-model pipelines with schema validation and CI gates. QGIS, ArcGIS, GRASS. CHIRPS, SMAP, ERA5, MODIS, Landsat, Sentinel, CMIP6, CFSv2, GFS, WeatherNext, and satellite foundation-model embeddings.
+Python, R, SQL and BigQuery, Google Earth Engine, bash, LaTeX. Language-model pipelines with schema validation and CI gates. QGIS, ArcGIS, GRASS. CHIRPS, SMAP, ERA5, MODIS, Landsat, Sentinel, CMIP6, CFSv2, GFS, WeatherNext, and satellite foundation-model embeddings. FAIR digital objects, RO-Crate, PROV-O.
 
 ## Contact
 
