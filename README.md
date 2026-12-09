@@ -39,12 +39,14 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 **From mobile phone data to urban acupuncture: an impact evaluation design in the context of a humanitarian crisis.**
 
-<table>
-<tr>
-<td width="45%"><img src="https://revistas.urosario.edu.co/xml/3596/359663370012/359663370012_gf5.png" alt="Contact network for Bogotá over time, built from mobility data"><br><sub>Contact network for Bogotá over time. Figure from Isaza Villamizar et al. 2020, CC BY-NC-ND 4.0.</sub></td>
-<td><code>mobile-phone mobility → contact networks → high-transmission zones → targeted pedestrianization → quasi-experimental evaluation</code><br><br>During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data into contact networks, used them to find the zones with the highest transmission risk, and designed a small, targeted intervention there: pedestrianization as urban acupuncture. We implemented it, measured it and evaluated its impact as a quasi-experiment. Pedestrianization is associated with reduced network centrality in the zones with the highest transmission risk.<br><a href="https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.9205">Isaza Villamizar et al. 2020, <i>Desafíos</i></a> · evaluation under review at the <i>Journal of Computational Social Science</i></td>
-</tr>
-</table>
+<p align="center"><img src="assets/bogota-pedestrianization-pipeline.jpg" alt="From prioritized super-spreading zones across Bogotá to the pedestrianized streets around Parque Guernica in Teusaquillo" width="100%"></p>
+
+<sub>The pipeline for Teusaquillo, one of the three intervention zones. a) Super-spreading zones prioritized for pilots across Bogotá. b) Urban analysis and vulnerability of the high-risk zone. c) Actions by sector: pedestrianized and slow streets, risk communication, handwashing points and activities in public space. d) The city agencies that carried it out. Parra-Salazar et al., under review.</sub>
+
+<code>mobile-phone mobility → contact networks → 13 high transmission-risk zones → urban analysis → pedestrianization with the city → difference-in-differences against control zones</code>
+
+During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data into contact networks and ranked the zones where infection was most likely to spread. With the Secretary of Health and the other city agencies involved, we analysed the 13 highest-ranked zones street by street, chose three (Teusaquillo, Engativá and Las Ferias), and from September 2021 temporarily turned streets next to parks and shops into walkable space, with risk communication and health monitoring: urban acupuncture. Against the ten remaining zones, network centrality fell in the treated zones, most in Teusaquillo; Engativá went the other way, and the paper says so.<br>
+[Isaza Villamizar et al. 2020, *Desafíos*](https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.9205) (the data pipeline) · evaluation by Parra-Salazar et al., under review at the *Journal of Computational Social Science*
 
 ### Reading migration from space
 
