@@ -1,11 +1,13 @@
-<p align="center"><img src="assets/banners/profile.svg" alt="Alejandro Feged-Rivadeneira: evidence that reaches the person who decides" width="100%"></p>
+<p><img src="assets/banner.svg" alt="alejandro feged: spatial intelligence pipelines for decisions" width="100%"></p>
 
-<p align="center">
-<a href="https://alejandrofeged.netlify.app/"><img src="https://img.shields.io/badge/website-alejandrofeged.netlify.app-22262B?style=flat-square" alt="Website"></a>
-<a href="https://scholar.google.com/citations?user=gUOdmrkAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-profile-22262B?style=flat-square" alt="Google Scholar"></a>
-<a href="https://orcid.org/0000-0001-8649-4213"><img src="https://img.shields.io/badge/ORCID-0000--0001--8649--4213-22262B?style=flat-square" alt="ORCID"></a>
-<a href="https://www.linkedin.com/in/alejandro-feged-b8a7121/"><img src="https://img.shields.io/badge/LinkedIn-alejandro--feged-22262B?style=flat-square" alt="LinkedIn"></a>
-<a href="mailto:alejandrofeged@gmail.com"><img src="https://img.shields.io/badge/email-alejandrofeged%40gmail.com-C1440E?style=flat-square" alt="Email"></a>
+<p>
+<a href="https://alejandrofeged.netlify.app/"><img src="assets/btn-website.svg" alt="Website" height="42"></a>
+<a href="https://scholar.google.com/citations?user=gUOdmrkAAAAJ&hl=en"><img src="assets/btn-scholar.svg" alt="Google Scholar" height="42"></a>
+<a href="https://orcid.org/0000-0001-8649-4213"><img src="assets/btn-orcid.svg" alt="ORCID" height="42"></a>
+<a href="https://www.linkedin.com/in/alejandro-feged-b8a7121/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>
+<a href="https://capybaracenter.blogspot.com/"><img src="assets/btn-capybara.svg" alt="Capybara Geek Center" height="42"></a>
+<a href="https://supercontra.blogspot.com/"><img src="assets/btn-writing.svg" alt="supercontra (writing)" height="42"></a>
+<a href="mailto:alejandrofeged@gmail.com"><img src="assets/btn-email.svg" alt="alejandrofeged@gmail.com" height="42"></a>
 </p>
 
 Never in history have we had so much information, and never have we failed so staggeringly to act on it.
@@ -14,10 +16,7 @@ Closing that gap is the core of my work: combining technology with stakeholder e
 
 Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Program Director, Government and Public Transformation, Tecnológico de Monterrey, Mexico City. Founder of [Capybara Geek Center](https://capybaracenter.blogspot.com/).
 
-
----
-
-## What I work on
+<p><img src="assets/sec-work.svg" alt="01 What I work on" width="100%"></p>
 
 **AI and the production of evidence.** What changes when language models take part in research and public reporting, and how to keep the result auditable. JANUS turns that into code: claims that cannot be traced to evidence are blocked from export, model coding is benchmarked against a human gold standard, and seeded errors test whether the gates catch what they claim to catch.
 
@@ -29,9 +28,11 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 **Method.** Calibrated detection with matched negative controls, topological data analysis, and auditability contracts for analysis pipelines. A screen is judged by what it correctly rejects.
 
----
+<p><img src="assets/sec-decision.svg" alt="02 From data to decision" width="100%"></p>
 
-## From data to decision
+<p><img src="assets/pipeline.svg" alt="Seven stages: collect, model, map and dashboard (machine); know when to stop, prioritize places, align people, decide (people)" width="100%"></p>
+
+Most of what I build is a spatial intelligence pipeline: satellite, mobility, news and survey data turned into models, maps and dashboards that someone uses to decide. AI is now good at the first half of that chain. The second half is still human work. In the Bogotá project below, AI could have built much of the mobility pipeline and the dashboards; it could not have run the dialogue between city agencies, brought along the merchants on the streets that were pedestrianized, chosen which zones to intervene, or carried the ethical weight of decisions that touched millions of people. Knowing when to stop, and handing someone with no training in reading figures a simple output they can use, is a judgement call too.
 
 <sub>Three end-to-end pipelines, each running from a raw signal to something a decision-maker can act on.</sub>
 
@@ -89,30 +90,26 @@ On the Colombian Pacific coast, we combined case records, where each patient cam
 
 <sub>Most of the data analysis and software for the Bogotá and Guapi projects was developed by Felipe González-Casabianca and Andrea Parra.</sub>
 
----
-
-## Featured repositories
+<p><img src="assets/sec-repos.svg" alt="03 Featured repositories" width="100%"></p>
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/alejandrofeged/Janus"><img src="assets/banners/Janus.svg" alt="JANUS"></a><br><b><a href="https://github.com/alejandrofeged/Janus">Janus</a></b> · reference implementation<br><sub>A validator that blocks export unless every quality gate and the claim-evidence contract pass, so the contract can run in CI. Python.</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/alejandrofeged/capybara-ews"><img src="assets/banners/capybara-ews.svg" alt="Capybara EWS"></a><br><b><a href="https://github.com/alejandrofeged/capybara-ews">capybara-ews</a></b> · operational model<br><sub>Multi-hazard wildfire and flood early warning in Earth Engine, with retractions and failed tests published. JavaScript.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alejandrofeged/Janus"><img src="assets/card-Janus.svg" alt="JANUS"></a><br><b><a href="https://github.com/alejandrofeged/Janus">Janus</a></b> · reference implementation<br><sub>A validator that blocks export unless every quality gate and the claim-evidence contract pass, so the contract can run in CI. Python.</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/alejandrofeged/capybara-ews"><img src="assets/card-capybara-ews.svg" alt="Capybara EWS"></a><br><b><a href="https://github.com/alejandrofeged/capybara-ews">capybara-ews</a></b> · operational model<br><sub>Multi-hazard wildfire and flood early warning in Earth Engine, with retractions and failed tests published. JavaScript.</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/alejandrofeged/conflict-framing"><img src="assets/banners/conflict-framing.svg" alt="Conflict Framing Elasticity"></a><br><b><a href="https://github.com/alejandrofeged/conflict-framing">conflict-framing</a></b> · manuscript and code<br><sub>How strongly media tone reacts to conflict across 40 countries, 2017 to 2026. BigQuery, Python.</sub></td>
-<td valign="top"><a href="https://github.com/alejandrofeged/shape-of-democracy"><img src="assets/banners/shape-of-democracy.svg" alt="The Shape of Democracy"></a><br><b><a href="https://github.com/alejandrofeged/shape-of-democracy">shape-of-democracy</a></b> · manuscript and code<br><sub>Higher-order structure in electoral conversation networks that modularity does not see, tested against degree-preserving nulls. Python.</sub></td>
+<td valign="top"><a href="https://github.com/alejandrofeged/conflict-framing"><img src="assets/card-conflict-framing.svg" alt="Conflict Framing Elasticity"></a><br><b><a href="https://github.com/alejandrofeged/conflict-framing">conflict-framing</a></b> · manuscript and code<br><sub>How strongly media tone reacts to conflict across 40 countries, 2017 to 2026. BigQuery, Python.</sub></td>
+<td valign="top"><a href="https://github.com/alejandrofeged/shape-of-democracy"><img src="assets/card-shape-of-democracy.svg" alt="The Shape of Democracy"></a><br><b><a href="https://github.com/alejandrofeged/shape-of-democracy">shape-of-democracy</a></b> · manuscript and code<br><sub>Higher-order structure in electoral conversation networks that modularity does not see, tested against degree-preserving nulls. Python.</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://github.com/alejandrofeged/shapesofevolution"><img src="assets/banners/shapesofevolution.svg" alt="The Shape of Evolution"></a><br><b><a href="https://github.com/alejandrofeged/shapesofevolution">shapesofevolution</a></b> · preprint and code<br><sub>What persistent homology can and cannot recover from genetic distance: simulations, a non-recombining control, MalariaGEN Pf7. Python.</sub></td>
-<td valign="top"><a href="https://github.com/alejandrofeged/Capybara"><img src="assets/banners/Capybara.svg" alt="Capybara TDA"></a><br><b><a href="https://github.com/alejandrofeged/Capybara">Capybara</a></b> · working code<br><sub>Where to cut a connected fuel bed: Liebig receptivity and the topology of fuel across three fire regimes. Python, Earth Engine.</sub></td>
+<td valign="top"><a href="https://github.com/alejandrofeged/shapesofevolution"><img src="assets/card-shapesofevolution.svg" alt="The Shape of Evolution"></a><br><b><a href="https://github.com/alejandrofeged/shapesofevolution">shapesofevolution</a></b> · preprint and code<br><sub>What persistent homology can and cannot recover from genetic distance: simulations, a non-recombining control, MalariaGEN Pf7. Python.</sub></td>
+<td valign="top"><a href="https://github.com/alejandrofeged/Capybara"><img src="assets/card-Capybara.svg" alt="Capybara TDA"></a><br><b><a href="https://github.com/alejandrofeged/Capybara">Capybara</a></b> · working code<br><sub>Where to cut a connected fuel bed: Liebig receptivity and the topology of fuel across three fire regimes. Python, Earth Engine.</sub></td>
 </tr>
 </table>
 
 <sub>This account holds reference implementations and replication materials, not day-to-day development. Team code for several of the projects below lives with collaborators and partner institutions, so the commit history here is sparse by design.</sub>
 
----
-
-## Research highlights
+<p><img src="assets/sec-highlights.svg" alt="04 Research highlights" width="100%"></p>
 
 ### Auditable AI and FAIR evidence
 
@@ -174,9 +171,7 @@ On the Colombian Pacific coast, we combined case records, where each patient cam
 
 The multi-hazard early warning model can also be opened directly in Earth Engine [here](https://code.earthengine.google.com/?accept_repo=users/alejandrofeged/human-print).
 
----
-
-## Publications
+<p><img src="assets/sec-publications.svg" alt="05 Publications" width="100%"></p>
 
 Twenty-four years across primate behavioural ecology, malaria in the Amazon, urban ecology, epidemic response and computational social science. The question underneath has not changed: how the behaviour of a population becomes visible in data, and what has to happen for that visibility to change a decision.
 
@@ -209,12 +204,8 @@ Twenty-four years across primate behavioural ecology, malaria in the Amazon, urb
 
 </details>
 
----
+<p><img src="assets/sec-tools.svg" alt="06 Tools and contact" width="100%"></p>
 
-## Tools
+**Tools.** Python, R, SQL and BigQuery, Google Earth Engine, bash, LaTeX. Language-model pipelines with schema validation and CI gates. QGIS, ArcGIS, GRASS. CHIRPS, SMAP, ERA5, MODIS, Landsat, Sentinel, CMIP6, CFSv2, GFS, WeatherNext, and satellite foundation-model embeddings. FAIR digital objects, RO-Crate, PROV-O.
 
-Python, R, SQL and BigQuery, Google Earth Engine, bash, LaTeX. Language-model pipelines with schema validation and CI gates. QGIS, ArcGIS, GRASS. CHIRPS, SMAP, ERA5, MODIS, Landsat, Sentinel, CMIP6, CFSv2, GFS, WeatherNext, and satellite foundation-model embeddings. FAIR digital objects, RO-Crate, PROV-O.
-
-## Contact
-
-[alejandrofeged@gmail.com](mailto:alejandrofeged@gmail.com) · [Website](https://alejandrofeged.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/alejandro-feged-b8a7121/) · [Capybara Geek Center](https://capybaracenter.blogspot.com/)
+**Contact.** [alejandrofeged@gmail.com](mailto:alejandrofeged@gmail.com) · [Website](https://alejandrofeged.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/alejandro-feged-b8a7121/) · [Capybara Geek Center](https://capybaracenter.blogspot.com/) · Writing in Spanish at [supercontra](https://supercontra.blogspot.com/)
