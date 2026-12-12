@@ -181,10 +181,10 @@ Twenty-four years across primate behavioural ecology, malaria in the Amazon, urb
 - Escobedo, Clerici, Staudhammer, **Feged-Rivadeneira**, Bohorquez, Tovar (2018). Trees and crime in Bogotá, Colombia: is the link an ecosystem disservice or service? *Land Use Policy* 78, 583–592.
 - Camargo, Sampayo, Peña Galindo, Escobedo, Carriazo, **Feged-Rivadeneira** (2020). Exploring the dynamics of migration, armed conflict, urbanization and anthropogenic change in Colombia. *PLoS ONE* 15(11), e0242266.
 - Escobedo, Bottin, Clerici, Camargo, **Feged-Rivadeneira** (2022). Evaluating the role of spatial landscape literacy in public participation processes and opinions on environmental issues and ecosystem services. *Environmental Management* 69(2), 244–257.
-- Silva Barbosa, Peña-Galindo, Sampayo, Londoño-Méndez, et al. (2024). Estimating the incidence of Venezuelan migration and other socioeconomic factors on urban growth in Colombia. *PLoS ONE* 19(4), e0301552.
+- Silva Barbosa, Peña-Galindo, Sampayo, Londoño-Méndez, et al. (2024). Estimating the incidence of Venezuelan migration and other socioeconomic factors on urban growth in Colombia. *PLoS ONE* 19(4), e0301552. Data and scripts: [pbtsilvab/migration_urbanization](https://github.com/pbtsilvab/migration_urbanization)
 
 **Malaria, spatial epidemiology and genomics**
-- **Feged-Rivadeneira**, Ángel, González-Casabianca, Rivera (2018). Malaria intensity in Colombia by regions and populations. *PLoS ONE* 13(9), e0203673.
+- **Feged-Rivadeneira**, Ángel, González-Casabianca, Rivera (2018). Malaria intensity in Colombia by regions and populations. *PLoS ONE* 13(9), e0203673. Data: [Malaria incidents by municipality, figshare](https://doi.org/10.6084/m9.figshare.6863780)
 - Knudson, González-Casabianca, **Feged-Rivadeneira**, et al. (2020). Spatio-temporal dynamics of *Plasmodium falciparum* transmission within a spatial unit on the Colombian Pacific coast. *Scientific Reports* 10, 3756.
 - Ballesteros, Muñoz, Patiño, Hernández, et al. (2021). Deciphering the introduction and transmission of SARS-CoV-2 in the Colombian Amazon Basin. *PLoS Neglected Tropical Diseases* 15(4), e0009327.
 - **Feged-Rivadeneira**, Del Cairo, Vargas (2019). Demographic and epidemic transitions in peri-urban areas of Colombia: a multilevel study of malaria in San José del Guaviare. *Environment and Urbanization* 31(1), 325–348.
@@ -192,7 +192,7 @@ Twenty-four years across primate behavioural ecology, malaria in the Amazon, urb
 
 **Scaling, networks and public decision-making**
 - **Feged-Rivadeneira**, Andrade-Rivas, González-Casabianca, et al. (2022). Scaling patterns of human diseases and population size in Colombia. *Global Environmental Change* 75, 102546.
-- Cárdenas-Sánchez, Sampayo, Rodríguez-Prieto, et al. (2022). A comparative framework to analyze convergence on Twitter electoral conversations. *Scientific Reports* 12, 19062.
+- Cárdenas-Sánchez, Sampayo, Rodríguez-Prieto, et al. (2022). A comparative framework to analyze convergence on Twitter electoral conversations. *Scientific Reports* 12, 19062. Code and data: [dcardenas11831/Twitter-elections-consensus](https://github.com/dcardenas11831/Twitter-elections-consensus)
 - Isaza Villamizar, González-Casabianca, Herrera, Rodríguez-Barraquer, Ángel, Corredor, **Feged-Rivadeneira** (2020). Políticas públicas, grandes datos, teoría de redes y COVID-19. *Desafíos* 32(2).
 
 **Behavioural ecology**
