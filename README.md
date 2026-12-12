@@ -15,6 +15,8 @@ Closing that gap is the core of my work: combining technology with stakeholder e
 
 Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Program Director, Government and Public Transformation, Tecnológico de Monterrey, Mexico City. Founder of [Capybara Geek Center](https://capybaracenter.blogspot.com/).
 
+**Most of the data analysis and software for the Bogotá and Guapi projects (the COVID-19 pedestrianization work in Bogotá, the spatiotemporal dynamics of malaria in Guapi and the topological data analysis of malaria in Colombia) was developed by Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)) and Andrea Parra ([GeoInsights pipeline](https://github.com/Data-Lama/covid_geoinsights_pipeline)).**
+
 <p><img src="assets/sec-work.svg" alt="01 What I work on" width="100%"></p>
 
 **AI and the production of evidence.** What changes when language models take part in research and public reporting, and how to keep the result auditable. JANUS turns that into code: claims that cannot be traced to evidence are blocked from export, model coding is benchmarked against a human gold standard, and seeded errors test whether the gates catch what they claim to catch.
@@ -87,7 +89,6 @@ During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data in
 
 On the Colombian Pacific coast, we combined case records, where each patient came from and parasite genetics to define the transmission unit served by one health facility (the area that contributes 95 % of its cases), and used topological data analysis to map the connectivity between the parasite populations circulating inside it. Our first application of TDA to pathogen data. It also sized the asymptomatic reservoir and the Pfhrp2/3 deletions that make rapid tests miss cases. [Knudson et al. 2020, *Scientific Reports*](https://doi.org/10.1038/s41598-020-60676-1) · <sub>figures CC BY 4.0</sub>
 
-<sub>Most of the data analysis and software for the Bogotá and Guapi projects was developed by Felipe González-Casabianca and Andrea Parra.</sub>
 
 <p><img src="assets/sec-repos.svg" alt="03 Featured repositories" width="100%"></p>
 
