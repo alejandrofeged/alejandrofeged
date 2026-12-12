@@ -94,6 +94,9 @@ On the Colombian Pacific coast, we combined case records, where each patient cam
 
 <table>
 <tr>
+<td colspan="2" valign="top"><a href="https://github.com/Data-Lama"><img src="assets/card-data-lama.svg" alt="Data-Lama: geographical intelligence pipelines" width="100%"></a><br><b><a href="https://github.com/Data-Lama">Data-Lama</a></b> · geographical intelligence pipelines<br><sub>A lot of the work by Felipe González-Casabianca and Andrea Parra: the <a href="https://github.com/Data-Lama/covid_geoinsights_pipeline">GeoInsights pipeline</a>, contact graphs, Earth Engine analyses and situation reports for COVID-19 and malaria in Colombia.</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/alejandrofeged/Janus"><img src="assets/card-Janus.svg" alt="JANUS"></a><br><b><a href="https://github.com/alejandrofeged/Janus">Janus</a></b> · reference implementation<br><sub>A validator that blocks export unless every quality gate and the claim-evidence contract pass, so the contract can run in CI. Python.</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/alejandrofeged/capybara-ews"><img src="assets/card-capybara-ews.svg" alt="Capybara EWS"></a><br><b><a href="https://github.com/alejandrofeged/capybara-ews">capybara-ews</a></b> · operational model<br><sub>Multi-hazard wildfire and flood early warning in Earth Engine, with retractions and failed tests published. JavaScript.</sub></td>
 </tr>
