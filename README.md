@@ -7,7 +7,6 @@
 <a href="https://www.linkedin.com/in/alejandro-feged-b8a7121/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>
 <a href="https://capybaracenter.blogspot.com/"><img src="assets/btn-capybara.svg" alt="Capybara Geek Center" height="42"></a>
 <a href="https://supercontra.blogspot.com/"><img src="assets/btn-writing.svg" alt="supercontra (writing)" height="42"></a>
-<a href="mailto:alejandrofeged@gmail.com"><img src="assets/btn-email.svg" alt="alejandrofeged@gmail.com" height="42"></a>
 </p>
 
 Never in history have we had so much information, and never have we failed so staggeringly to act on it.
@@ -204,8 +203,10 @@ Twenty-four years across primate behavioural ecology, malaria in the Amazon, urb
 
 </details>
 
-<p><img src="assets/sec-tools.svg" alt="06 Tools and contact" width="100%"></p>
+<p><img src="assets/sec-tools.svg" alt="06 Tools and links" width="100%"></p>
 
 **Tools.** Python, R, SQL and BigQuery, Google Earth Engine, bash, LaTeX. Language-model pipelines with schema validation and CI gates. QGIS, ArcGIS, GRASS. CHIRPS, SMAP, ERA5, MODIS, Landsat, Sentinel, CMIP6, CFSv2, GFS, WeatherNext, and satellite foundation-model embeddings. FAIR digital objects, RO-Crate, PROV-O.
 
-**Contact.** [alejandrofeged@gmail.com](mailto:alejandrofeged@gmail.com) · [Website](https://alejandrofeged.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/alejandro-feged-b8a7121/) · [Capybara Geek Center](https://capybaracenter.blogspot.com/) · Writing in Spanish at [supercontra](https://supercontra.blogspot.com/)
+**Links.** [Website](https://alejandrofeged.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/alejandro-feged-b8a7121/) · [Capybara Geek Center](https://capybaracenter.blogspot.com/) · Writing in Spanish at [supercontra](https://supercontra.blogspot.com/)
+
+<p><img src="assets/remolinos-banda.jpg" alt="" width="100%"></p>
