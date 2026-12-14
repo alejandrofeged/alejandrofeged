@@ -15,7 +15,7 @@ Closing that gap is the core of my work: combining technology with stakeholder e
 
 Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Program Director, Government and Public Transformation, Tecnológico de Monterrey, Mexico City. Founder of [Capybara Geek Center](https://capybaracenter.blogspot.com/).
 
-**Most of the data analysis and software for the Bogotá and Guapi projects (the COVID-19 pedestrianization work in Bogotá, the spatiotemporal dynamics of malaria in Guapi and the topological data analysis of malaria in Colombia) was developed by Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)) and Andrea Parra ([GeoInsights pipeline](https://github.com/Data-Lama/covid_geoinsights_pipeline)).**
+**Most of the data analysis and software for the Bogotá and Guapi projects (the COVID-19 pedestrianization work in Bogotá, the spatiotemporal dynamics of malaria in Guapi and the topological data analysis of malaria in Colombia) was developed by Felipe González-Casabianca ([@minigonche](https://github.com/minigonche)) and Andrea Parra ([@ap3rg](https://github.com/ap3rg)); much of it lives in [Data-Lama](https://github.com/Data-Lama).**
 
 <p><img src="assets/sec-work.svg" alt="01 What I work on" width="100%"></p>
 
@@ -49,6 +49,7 @@ Most of what I build is a spatial intelligence pipeline: satellite, mobility, ne
 
 During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data into contact networks and ranked the zones where infection was most likely to spread. With the Secretary of Health and the other city agencies involved, we analysed the 13 highest-ranked zones street by street, chose three (Teusaquillo, Engativá and Las Ferias), and from September 2021 temporarily turned streets next to parks and shops into walkable space, with risk communication and health monitoring: urban acupuncture. Against the ten remaining zones, network centrality fell in the treated zones, most in Teusaquillo; Engativá went the other way, and the paper says so.<br>
 [Isaza Villamizar et al. 2020, *Desafíos*](https://doi.org/10.12804/revistas.urosario.edu.co/desafios/a.9205) (the data pipeline) · evaluation by Parra-Salazar et al., under review at the *Journal of Computational Social Science*
+<br>Code, by Andrea Parra and Felipe González-Casabianca: [covid_contact_graphs](https://github.com/Data-Lama/covid_contact_graphs) (contact graphs from geolocated mobile-device data) · [covid_geoinsights_pipeline](https://github.com/Data-Lama/covid_geoinsights_pipeline) (automated mobility reports for decision makers) · [COVID-reports](https://github.com/Data-Lama/COVID-reports) (the weekly reports)
 
 ### Reading migration from space
 
@@ -88,6 +89,7 @@ During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data in
 <code>case records and travel origin → parasite genotyping → population structure → topological network → transmission unit</code>
 
 On the Colombian Pacific coast, we combined case records, where each patient came from and parasite genetics to define the transmission unit served by one health facility (the area that contributes 95 % of its cases), and used topological data analysis to map the connectivity between the parasite populations circulating inside it. Our first application of TDA to pathogen data. It also sized the asymptomatic reservoir and the Pfhrp2/3 deletions that make rapid tests miss cases. [Knudson et al. 2020, *Scientific Reports*](https://doi.org/10.1038/s41598-020-60676-1) · <sub>figures CC BY 4.0</sub>
+<br>Code, by Felipe González-Casabianca: [mapperKD](https://github.com/minigonche/mapperKD) and [tda_mapper](https://github.com/minigonche/tda_mapper), Mapper in k dimensions in R, the topological method behind the Guapi network and the TDA work on malaria in Colombia
 
 
 <p><img src="assets/sec-repos.svg" alt="03 Featured repositories" width="100%"></p>
