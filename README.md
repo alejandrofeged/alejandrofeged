@@ -23,6 +23,8 @@ Computational social scientist. Ph.D. Anthropology, Stanford. Professor and Prog
 
 **Public policy, end to end.** Designing an intervention from data, implementing it with government, measuring it and evaluating its impact.
 
+**Pathogen evolution and drug resistance.** How malaria parasites acquire resistance to antimalarial drugs, and the conditions under which they have repeatedly evolved it. My part is anthropological: how human movement, culture and the economy (indigenous communities, illegal armed groups, illegal mining) meet land use, deforestation and climate to create those conditions.
+
 **Democratic erosion and public discourse.** Measures of media framing and polarization built from the GDELT event record and from electoral conversation networks in fourteen elections.
 
 **Early warning systems, held to account.** Operational wildfire, flood and heat risk delivered as situation reports that fire brigades and municipalities use before a season rather than after it. Every report ends with binding tests that are scored in public, including when they fail.
@@ -91,12 +93,17 @@ During the COVID-19 emergency in Bogotá we turned mobile-phone mobility data in
 On the Colombian Pacific coast, we combined case records, where each patient came from and parasite genetics to define the transmission unit served by one health facility (the area that contributes 95 % of its cases), and used topological data analysis to map the connectivity between the parasite populations circulating inside it. Our first application of TDA to pathogen data. It also sized the asymptomatic reservoir and the Pfhrp2/3 deletions that make rapid tests miss cases. [Knudson et al. 2020, *Scientific Reports*](https://doi.org/10.1038/s41598-020-60676-1) · <sub>figures CC BY 4.0</sub>
 <br>Code, by Felipe González-Casabianca: [mapperKD](https://github.com/minigonche/mapperKD) and [tda_mapper](https://github.com/minigonche/tda_mapper), Mapper in k dimensions in R, the topological method behind the Guapi network and the TDA work on malaria in Colombia
 
+**The larger question: drug resistance.** Our group works on the general problem of how malaria parasites acquire resistance to antimalarial drugs. Colombia and Southeast Asia are two of the few places in the world where the parasite has evolved resistance on its own. Our topological method, which combines epidemiology and bioinformatics, helped us understand how heterogeneous transmission at the local level, with endemic and epidemic places side by side, favours both clonal persistence and recombination, and we use it to characterize the conditions under which the pathogen has repeatedly evolved resistance.
+
+My role is the anthropological part: how human movement and cultural and socioeconomic factors (indigenous communities, illegal armed groups, illegal mining) interact with the environmental context (land use, deforestation, climate) to produce the optimal conditions for pathogen evolution. It is the work of a multidisciplinary team.<br>
+Code: [pathogen_study_regions_generator](https://github.com/Data-Lama/pathogen_study_regions_generator) (study regions for a pathogen over a territory) and [gee_mining_malaria](https://github.com/Data-Lama/gee_mining_malaria) (gold mining mapped from satellite imagery) in Data-Lama · [shapesofevolution](https://github.com/alejandrofeged/shapesofevolution) (what topology can and cannot recover from parasite genetic distance)
+
 
 <p><img src="assets/sec-repos.svg" alt="03 Featured repositories" width="100%"></p>
 
 <table>
 <tr>
-<td colspan="2" valign="top"><a href="https://github.com/Data-Lama"><img src="assets/card-data-lama.svg" alt="Data-Lama: geographical intelligence pipelines" width="100%"></a><br><b><a href="https://github.com/Data-Lama">Data-Lama</a></b> · geographical intelligence pipelines<br><sub>A lot of the work by Felipe González-Casabianca and Andrea Parra: the <a href="https://github.com/Data-Lama/covid_geoinsights_pipeline">GeoInsights pipeline</a>, contact graphs, Earth Engine analyses and situation reports for COVID-19 and malaria in Colombia.</sub></td>
+<td colspan="2" valign="top"><a href="https://github.com/Data-Lama"><img src="assets/card-data-lama.svg" alt="Data-Lama: geographical intelligence pipelines" width="100%"></a><br><b><a href="https://github.com/Data-Lama">Data-Lama</a></b> · geographical intelligence pipelines<br><sub>Pipelines built by Felipe González-Casabianca and Andrea Parra for the projects I led as principal investigator: the <a href="https://github.com/Data-Lama/covid_geoinsights_pipeline">GeoInsights pipeline</a>, contact graphs, Earth Engine analyses and situation reports for COVID-19, and the malaria and drug-resistance work in Colombia.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/alejandrofeged/Janus"><img src="assets/card-Janus.svg" alt="JANUS"></a><br><b><a href="https://github.com/alejandrofeged/Janus">Janus</a></b> · reference implementation<br><sub>A validator that blocks export unless every quality gate and the claim-evidence contract pass, so the contract can run in CI. Python.</sub></td>
